@@ -1,0 +1,64 @@
+# .gitignore — HF Space repo
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS junk ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Raw datasets — DO NOT commit to Space repo ────────────────────────────────
+# (too large, not needed for inference)
+preprocessing/spotify.csv
+preprocessing/bollywood.csv
+dataset_creation/
+
+# ── Intermediate numpy splits — not needed for inference ─────────────────────
+preprocessing/pipeline_outputs/sp_train.parquet
+preprocessing/pipeline_outputs/sp_val.parquet
+preprocessing/pipeline_outputs/sp_test.parquet
+preprocessing/pipeline_outputs/bw_processed.parquet
+preprocessing/pipeline_outputs/sp_train_audio.npy
+preprocessing/pipeline_outputs/sp_val_audio.npy
+preprocessing/pipeline_outputs/sp_test_audio.npy
+preprocessing/pipeline_outputs/bw_audio.npy
+preprocessing/pipeline_outputs/sp_train_labels.npy
+preprocessing/pipeline_outputs/sp_val_labels.npy
+preprocessing/pipeline_outputs/sp_test_labels.npy
+preprocessing/pipeline_outputs/bw_labels.npy
+preprocessing/pipeline_outputs/bw_kfolds.pkl
+
+# ── HuggingFace cache ─────────────────────────────────────────────────────────
+.cache/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Test files ────────────────────────────────────────────────────────────────
+inference/test_api.py

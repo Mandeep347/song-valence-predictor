@@ -1,0 +1,102 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.3806498171941116,
+    "val_mae_z": 0.7267,
+    "val_rmse_z": 0.8773,
+    "val_pearson_z": 0.4933,
+    "val_mae": 0.1659,
+    "val_rmse": 0.2003,
+    "val_pearson": 0.4933
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.35622488203153363,
+    "val_mae_z": 0.7266,
+    "val_rmse_z": 0.8828,
+    "val_pearson_z": 0.5063,
+    "val_mae": 0.1659,
+    "val_rmse": 0.2016,
+    "val_pearson": 0.5063
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.3465674023046228,
+    "val_mae_z": 0.7194,
+    "val_rmse_z": 0.8717,
+    "val_pearson_z": 0.5119,
+    "val_mae": 0.1643,
+    "val_rmse": 0.199,
+    "val_pearson": 0.5119
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.3416541376384474,
+    "val_mae_z": 0.7071,
+    "val_rmse_z": 0.8621,
+    "val_pearson_z": 0.5234,
+    "val_mae": 0.1614,
+    "val_rmse": 0.1968,
+    "val_pearson": 0.5234
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.3248360866333739,
+    "val_mae_z": 0.7009,
+    "val_rmse_z": 0.8565,
+    "val_pearson_z": 0.5333,
+    "val_mae": 0.16,
+    "val_rmse": 0.1956,
+    "val_pearson": 0.5333
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.30097207522749647,
+    "val_mae_z": 0.7016,
+    "val_rmse_z": 0.8594,
+    "val_pearson_z": 0.5303,
+    "val_mae": 0.1602,
+    "val_rmse": 0.1962,
+    "val_pearson": 0.5303
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.2612915444137963,
+    "val_mae_z": 0.7286,
+    "val_rmse_z": 0.9073,
+    "val_pearson_z": 0.5115,
+    "val_mae": 0.1663,
+    "val_rmse": 0.2072,
+    "val_pearson": 0.5115
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.2095656103556238,
+    "val_mae_z": 0.7507,
+    "val_rmse_z": 0.9318,
+    "val_pearson_z": 0.4681,
+    "val_mae": 0.1714,
+    "val_rmse": 0.2128,
+    "val_pearson": 0.4681
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.14349013891637452,
+    "val_mae_z": 0.785,
+    "val_rmse_z": 0.9818,
+    "val_pearson_z": 0.465,
+    "val_mae": 0.1792,
+    "val_rmse": 0.2242,
+    "val_pearson": 0.465
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.11564321199739132,
+    "val_mae_z": 0.7499,
+    "val_rmse_z": 0.9309,
+    "val_pearson_z": 0.4773,
+    "val_mae": 0.1712,
+    "val_rmse": 0.2125,
+    "val_pearson": 0.4773
+  }
+]
